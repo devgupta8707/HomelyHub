@@ -1,0 +1,13 @@
+# Environment files
+backend/.env
+.env
+
+# Node modules
+backend/node_modules/
+Frontend/node_modules/
+
+# React build
+Frontend/build/
+
+# Logs
+npm-debug.log*
